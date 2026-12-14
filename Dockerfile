@@ -1,6 +1,6 @@
 # Keep the pinned Go toolchain aligned with go.mod and CI.
 # Update all pins together when newer security patches ship.
-FROM --platform=$BUILDPLATFORM golang:1.27.4-alpine@sha256:0a5f7fe796599ff487605987432e7619ae45beeb2fba4c2ce0b907879932aebf AS source
+FROM --platform=$BUILDPLATFORM golang:1.27.5-alpine@sha256:116c17d8c68fa18fe4d06e6701246279c4640780f2b45d91282fa33b3bc8e3b1 AS source
 WORKDIR /src
 # The pinned official Go image already includes the CA trust store.
 COPY go.mod go.sum* ./
